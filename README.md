@@ -16,7 +16,7 @@ Interested in high performance computing, GPU acceleration, and low-level system
 - **[Numerical Wave Equation Solver](https://github.com/MadhavMenon10/numrel-wave-evolution)**: (1+1)D scalar wave equation solver using the method of lines, second/fourth-order finite differences, and RK4 time integration, with stability and convergence analysis
 - **[SideQuest](https://chromewebstore.google.com/detail/sidequest/hgkkigjjnbjfbplckakbldnadnmepefm)**: Chrome extension that lets you highlight anything in a Claude reply and follow-up in a small side chat, without touching your main conversation. Runs on your own claude.ai account and No API key needed.
 - **[GPU Visualiser](https://github.com/MadhavMenon10/gpu-visualiser)**: An open-source web-app that lets you visualize floorplans of different GPU architectures and learn more about each hardware component. Currently supports 8 GPUs from NVIDIA, AMD, and Intel.
-
+<!-- 
 
 ## Courses Taken
 <details>
@@ -117,7 +117,7 @@ Interested in high performance computing, GPU acceleration, and low-level system
     </ul>
       </li>
   </ul>
-</details>
+</details> -->
 
 ## Contact
 You can reach me at my:
